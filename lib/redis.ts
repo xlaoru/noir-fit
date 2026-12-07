@@ -1,5 +1,8 @@
 import Redis from "ioredis"
 
-const redis = new Redis("redis://127.0.0.1:6379")
+const redisUrl =
+  process.env.REDIS_URL ?? process.env.KV_URL ?? "redis://127.0.0.1:6379"
+
+const redis = new Redis(redisUrl)
 
 export default redis
