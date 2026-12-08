@@ -27,14 +27,14 @@ export default function CartPage() {
                                         <path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6" />
                                     </svg>
                                 </div>
-                                <h3>Your cart is empty</h3>
+                                <h3 className="text-center">Your cart is empty</h3>
                                 <p className="text-sm">Add some items to get started.</p>
                                 <Link href="/#categories"><button className="px-6 py-3 cursor-pointer text-black font-semibold rounded-sm bg-zinc-100 hover:bg-zinc-300 transition-colors">Browse Products</button></Link>
                             </div>
                         )
                         : (
-                            <div className="flex flex-col lg:flex-row gap-8">
-                                <div className="flex-[0_0_60%] w-full flex flex-col gap-4">
+                            <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,3fr)_minmax(0,2fr)] gap-8">
+                                <div className="w-full flex flex-col gap-4">
                                     {items.map((item) => (
                                         <CartCard
                                             key={item.id}
@@ -49,8 +49,8 @@ export default function CartPage() {
                                         />
                                     ))}
                                 </div>
-                                <div className="flex-[0_0_40%] w-full">
-                                    <div className="sticky top-24 p-6 rounded-sm bg-zinc-900 border border-white/5 shadow-xl flex flex-col gap-5">
+                                <div className="w-full">
+                                    <div className="lg:sticky lg:top-24 p-4 sm:p-6 rounded-sm bg-zinc-900 border border-white/5 shadow-xl flex flex-col gap-5">
                                         <div className="flex flex-col gap-5 pb-5 border-b border-zinc-800">
                                             <h5>Order Summary</h5>
                                             <div className="flex justify-between">

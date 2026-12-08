@@ -52,7 +52,7 @@ export default function ProductsPage({ title, body, type, gender, products, cate
                                 <h3>Oops! Seems like we have not any <span className="capitalize">{activeCategory?.toLowerCase()}</span> positions<span>{gender ? ` for ${gender}` : ""}</span>.</h3>
                             )
                             : (
-                                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                                <div className="grid grid-cols-2 gap-x-3 gap-y-6 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
                                     {products.map((product) => (
                                         <ProductCard
                                             key={product.id}

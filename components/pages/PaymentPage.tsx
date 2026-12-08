@@ -21,8 +21,8 @@ export default function PaymentPage({ cardNumber, expireDate, cvv, nameOfCard }:
                     <Link href="/checkout"><ArrowLeft width={22} height={22} className="text-zinc-600 hover:text-zinc-100 cursor-pointer transition-colors" /></Link><h2 className="text-left">Payment</h2>
                 </div>
                 <div>
-                    <div className="flex flex-col lg:flex-row gap-8">
-                        <div className="flex-[0_0_55%] w-full flex flex-col gap-4 p-6 rounded-sm bg-zinc-900 border border-white/5 shadow-xl">
+                    <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,11fr)_minmax(0,9fr)] gap-8">
+                        <div className="w-full flex flex-col gap-4 p-4 sm:p-6 rounded-sm bg-zinc-900 border border-white/5 shadow-xl">
                             <form className="flex flex-col gap-2" action={createOrder.bind(null, items, total)}>
                                 <h5>Creadit Card</h5>
                                 <label
@@ -102,8 +102,8 @@ export default function PaymentPage({ cardNumber, expireDate, cvv, nameOfCard }:
                                 <button className="mt-3 flex items-center justify-center gap-2 px-6 py-3 cursor-pointer text-black font-semibold rounded-sm bg-zinc-100 hover:bg-zinc-300 transition-colors" type="submit">Pay <span className="font-bold">${total.toFixed(2)}</span></button>
                             </form>
                         </div>
-                        <div className="flex-[0_0_45%] w-full">
-                            <div className="sticky top-24 p-6 rounded-sm bg-zinc-900 border border-white/5 shadow-xl flex flex-col gap-5">
+                        <div className="w-full">
+                            <div className="lg:sticky lg:top-24 p-4 sm:p-6 rounded-sm bg-zinc-900 border border-white/5 shadow-xl flex flex-col gap-5">
                                 <h5>Review Order</h5>
                                 <div className="flex justify-between">
                                     <p className="text-sm text-zinc-400">Items ({amount})</p>

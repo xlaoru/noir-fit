@@ -15,7 +15,7 @@ export default function ShippingForm({
 }: IShippingFormProps) {
     return (
         <form
-            className="z-1000 p-6 rounded-sm w-[30%] flex flex-col gap-2 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-zinc-950"
+            className="z-1000 p-4 sm:p-6 rounded-sm w-[calc(100%-2rem)] max-w-md max-h-[calc(100dvh-2rem)] overflow-y-auto flex flex-col gap-2 fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 bg-zinc-950 border border-zinc-800"
             action={
                 async (formData: FormData) => {
                     await editShippingInfo(formData)

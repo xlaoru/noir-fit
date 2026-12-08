@@ -37,9 +37,9 @@ export default function OrderItem({ id, firstName, lastName, address, city, coun
 
     return (
         <div className={`grid grid-cols-2 items-center gap-x-4 ${isOpen ? "gap-y-3" : "gap-y-0"} bg-zinc-900 border border-zinc-800 rounded-sm hover:border-zinc-600 px-4 py-3 transition-colors hover:border-zinc-700 sm:grid-cols-[1.8fr_1fr_0.9fr_1fr_auto]`}>
-            <div>
+            <div className="min-w-0">
                 <p className="text-md uppercase tracking-[0.14em] text-zinc-500">Order ID</p>
-                <h5 className="truncate text-sm font-semibold text-zinc-100">{id}</h5>
+                <h5 className="truncate text-sm font-semibold text-zinc-100" title={id}>{id}</h5>
             </div>
             <div>
                 <p className="text-md uppercase tracking-[0.14em] text-zinc-500">Date</p>
@@ -66,10 +66,10 @@ export default function OrderItem({ id, firstName, lastName, address, city, coun
                 {
                     isOpen
                         ? (
-                            <ChevronUp className="h-4 w-4 text-zinc-400" onClick={() => setOpen(false)} />
+                            <ChevronUp className="h-6 w-6 p-1 cursor-pointer text-zinc-400" onClick={() => setOpen(false)} />
                         )
                         : (
-                            <ChevronDown className="h-4 w-4 text-zinc-400" onClick={() => setOpen(true)} />
+                            <ChevronDown className="h-6 w-6 p-1 cursor-pointer text-zinc-400" onClick={() => setOpen(true)} />
                         )
                 }
             </div>
@@ -80,14 +80,14 @@ export default function OrderItem({ id, firstName, lastName, address, city, coun
                 >
                 <div className="min-h-0">
                     <p className="uppercase text-md font-bold">Items</p>
-                    <div className="flex gap-10">
-                        <ul className="w-[65%]">
+                    <div className="flex flex-col md:flex-row gap-4 md:gap-10">
+                        <ul className="w-full md:w-[65%]">
                             {items.map((item) => (
                                 <li
                                     key={item.id}
                                     className="flex justify-between items-center gap-3 py-2"
                                 >
-                                    <div className="flex items-center gap-3">
+                                    <div className="flex items-center gap-3 min-w-0">
                                         <Image src={item.image} alt={item.title} width={50} height={50} className="rounded-sm" />
                                         <div>
                                             <h6>{item.title}</h6>
@@ -98,7 +98,7 @@ export default function OrderItem({ id, firstName, lastName, address, city, coun
                                 </li>
                             ))}
                         </ul>
-                        <div className="w-[35%] flex flex-col gap-5 bg-zinc-950 rounded-sm p-4 justify-center">
+                        <div className="w-full md:w-[35%] flex flex-col gap-5 bg-zinc-950 rounded-sm p-4 justify-center">
                             <div className="flex flex-col gap-2">
                                 <p className="uppercase text-md font-bold flex gap-1"><MapPin width={16} height={16} /> Shipping Address</p>
                                 <p className="text-sm text-zinc-400">{address}, {city}, {zipCode}, {country}</p>

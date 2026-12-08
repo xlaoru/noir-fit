@@ -77,14 +77,14 @@ export default function UserPage({
     return (
         <section>
             <div className="section-container py-0">
-                <div className="flex flex-col lg:flex-row gap-8">
-                    <div className="flex-[0_0_20%] w-full">
-                        <div className="sticky top-24 flex flex-col gap-4">
+                <div className="grid grid-cols-1 lg:grid-cols-[220px_minmax(0,1fr)] gap-6 lg:gap-8">
+                    <div className="w-full">
+                        <div className="lg:sticky lg:top-24 flex flex-col gap-4">
                             <h2 className="text-left">Account</h2>
                             <UserInfoTab slug={slug} tabs={tabs} currentTab={currentTab} />
                         </div>
                     </div>
-                    <div className="flex-[0_0_80%] w-full flex flex-col gap-4 pt-20">
+                    <div className="w-full min-w-0 flex flex-col gap-4 lg:pt-20">
                         {renderSelectedSection()}
                     </div>
                 </div>

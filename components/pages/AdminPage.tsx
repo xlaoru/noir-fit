@@ -45,7 +45,7 @@ export default function AdminPage({ categories, subCategories }: IAdminPageProps
         <section>
             <div className="section-container pt-0 flex flex-col gap-6">
                 <h2 className="text-left">Admin Page</h2>
-                <div className="flex flex-col gap-6 p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
+                <div className="flex flex-col gap-6 p-4 sm:p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
                     <form
                         ref={formRef}
                         className="flex flex-col gap-3"
@@ -136,7 +136,7 @@ export default function AdminPage({ categories, subCategories }: IAdminPageProps
                             className="h-11 px-3 bg-zinc-800 border border-zinc-700 rounded-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                             placeholder="500"
                         />
-                        <div className="flex justify-between gap-3">
+                        <div className="flex flex-col sm:flex-row sm:justify-between gap-3">
                             <div className="flex flex-col gap-2 flex-1">
                                 <label 
                                     htmlFor="productCategory"
@@ -265,7 +265,7 @@ export default function AdminPage({ categories, subCategories }: IAdminPageProps
                             className="h-11 px-3 bg-zinc-800 border border-zinc-700 rounded-sm text-zinc-100 placeholder:text-zinc-500 focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                             placeholder="Cotton, Wool, Polyester"
                         />
-                        <button type="submit" className="mt-3 bg-zinc-100 text-zinc-950 rounded px-4 py-2 cursor-pointer hover:bg-zinc-300 transition-colors">Submit</button>
+                        <button type="submit" className="mt-3 w-full sm:w-fit bg-zinc-100 text-zinc-950 rounded px-4 py-2 cursor-pointer hover:bg-zinc-300 transition-colors">Submit</button>
                     </form>
                 </div>
             </div>

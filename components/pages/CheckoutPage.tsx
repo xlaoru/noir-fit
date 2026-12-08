@@ -23,8 +23,8 @@ export default function CheckoutPage({ email, phoneNumber, firstName, lastName, 
                         <Link href="/cart"><ArrowLeft width={22} height={22} className="text-zinc-600 hover:text-zinc-100 cursor-pointer transition-colors" /></Link><h2 className="text-left">Checkout</h2>
                     </div>
                     <div>
-                        <div className="flex flex-col lg:flex-row gap-8">
-                            <div className="flex-[0_0_55%] w-full flex flex-col gap-4">
+                        <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,11fr)_minmax(0,9fr)] gap-8">
+                            <div className="w-full flex flex-col gap-4">
                                 <form className="flex flex-col gap-2" action={checkoutUser}>
                                     <h5>Contact Information</h5>
                                     <label
@@ -120,7 +120,7 @@ export default function CheckoutPage({ email, phoneNumber, firstName, lastName, 
                                placeholder:text-zinc-500
                                focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                                     />
-                                    <div className="flex justify-between gap-3">
+                                    <div className="flex flex-col sm:flex-row sm:justify-between gap-3">
                                         <div className="flex flex-col gap-2 flex-1">
                                             <label
                                                 htmlFor="city"
@@ -179,11 +179,11 @@ export default function CheckoutPage({ email, phoneNumber, firstName, lastName, 
                                             />
                                         </div>
                                     </div>
-                                    <button className="self-end mt-3 w-fit flex items-center justify-center gap-2 px-6 py-3 cursor-pointer text-black font-semibold rounded-sm bg-zinc-100 hover:bg-zinc-300 transition-colors" type="submit">Continue to Payment <ArrowRight width={18} height={18} /></button>
+                                    <button className="w-full sm:w-fit sm:self-end mt-3 flex items-center justify-center gap-2 px-6 py-3 cursor-pointer text-black font-semibold rounded-sm bg-zinc-100 hover:bg-zinc-300 transition-colors" type="submit">Continue to Payment <ArrowRight width={18} height={18} /></button>
                                 </form>
                             </div>
-                            <div className="flex-[0_0_45%] w-full">
-                                <div className="sticky top-24 p-6 rounded-sm bg-zinc-900 border border-white/5 shadow-xl flex flex-col gap-5">
+                            <div className="w-full">
+                                <div className="lg:sticky lg:top-24 p-4 sm:p-6 rounded-sm bg-zinc-900 border border-white/5 shadow-xl flex flex-col gap-5">
                                     <h5>Order Summary</h5>
                                     <div className="flex flex-col gap-5">
                                         {items.map((item) => (
