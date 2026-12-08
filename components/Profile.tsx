@@ -113,7 +113,7 @@ export default function Profile({
                                     </div>
                                 </div>
                                 <div className="flex flex-col sm:flex-row gap-3 sm:gap-2">
-                                    <div className="flex flex-col gap-2 flex-1">
+                                    <div className="flex flex-col gap-2 flex-1 min-w-0">
                                         <label
                                             htmlFor="firstName"
                                             className="text-sm text-zinc-400"
@@ -132,7 +132,7 @@ export default function Profile({
                                focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                                         />
                                     </div>
-                                    <div className="flex flex-col gap-2 flex-1">
+                                    <div className="flex flex-col gap-2 flex-1 min-w-0">
                                         <label
                                             htmlFor="lastName"
                                             className="text-sm text-zinc-400"

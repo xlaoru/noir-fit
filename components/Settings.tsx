@@ -8,7 +8,7 @@ export default function Settings({ }: ISettingsProps) {
             <div className="flex flex-col gap-6 p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
                 <form 
                     action={updatePassword}
-                    className="flex flex-col gap-2 flex-1"
+                    className="flex flex-col gap-2 flex-1 min-w-0"
                 >
                     <h6 className="mb-3">Change Password</h6>
                     <label htmlFor="currentPassword">Current Password</label>

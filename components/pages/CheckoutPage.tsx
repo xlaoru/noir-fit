@@ -64,7 +64,7 @@ export default function CheckoutPage({ email, phoneNumber, firstName, lastName, 
                                     <hr className="border border-zinc-800 my-5" />
                                     <h5>Shipping Address</h5>
                                     <div className="flex justify-between gap-3">
-                                        <div className="flex flex-col gap-2 flex-1">
+                                        <div className="flex flex-col gap-2 flex-1 min-w-0">
                                             <label
                                                 htmlFor="firstName"
                                                 className="text-sm text-zinc-400"
@@ -83,7 +83,7 @@ export default function CheckoutPage({ email, phoneNumber, firstName, lastName, 
                                focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                                             />
                                         </div>
-                                        <div className="flex flex-col gap-2 flex-1">
+                                        <div className="flex flex-col gap-2 flex-1 min-w-0">
                                             <label
                                                 htmlFor="lastName"
                                                 className="text-sm text-zinc-400"
@@ -121,7 +121,7 @@ export default function CheckoutPage({ email, phoneNumber, firstName, lastName, 
                                focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                                     />
                                     <div className="flex flex-col sm:flex-row sm:justify-between gap-3">
-                                        <div className="flex flex-col gap-2 flex-1">
+                                        <div className="flex flex-col gap-2 flex-1 min-w-0">
                                             <label
                                                 htmlFor="city"
                                                 className="text-sm text-zinc-400"
@@ -140,7 +140,7 @@ export default function CheckoutPage({ email, phoneNumber, firstName, lastName, 
                                focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                                             />
                                         </div>
-                                        <div className="flex flex-col gap-2 flex-1">
+                                        <div className="flex flex-col gap-2 flex-1 min-w-0">
                                             <label
                                                 htmlFor="country"
                                                 className="text-sm text-zinc-400"
@@ -159,7 +159,7 @@ export default function CheckoutPage({ email, phoneNumber, firstName, lastName, 
                                focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                                             />
                                         </div>
-                                        <div className="flex flex-col gap-2 flex-1">
+                                        <div className="flex flex-col gap-2 flex-1 min-w-0">
                                             <label
                                                 htmlFor="zipCode"
                                                 className="text-sm text-zinc-400"

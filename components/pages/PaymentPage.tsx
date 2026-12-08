@@ -43,7 +43,7 @@ export default function PaymentPage({ cardNumber, expireDate, cvv, nameOfCard }:
                                focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                                 />
                                 <div className="flex justify-between gap-3">
-                                    <div className="flex flex-col gap-2 flex-1">
+                                    <div className="flex flex-col gap-2 flex-1 min-w-0">
                                         <label
                                             htmlFor="expireDate"
                                             className="text-sm text-zinc-400"
@@ -62,7 +62,7 @@ export default function PaymentPage({ cardNumber, expireDate, cvv, nameOfCard }:
                                focus:outline-none focus:border-zinc-600 focus:ring-1 focus:ring-zinc-600"
                                         />
                                     </div>
-                                    <div className="flex flex-col gap-2 flex-1">
+                                    <div className="flex flex-col gap-2 flex-1 min-w-0">
                                         <label
                                             htmlFor="cvv"
                                             className="text-sm text-zinc-400"

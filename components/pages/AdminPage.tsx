@@ -137,7 +137,7 @@ export default function AdminPage({ categories, subCategories }: IAdminPageProps
                             placeholder="500"
                         />
                         <div className="flex flex-col sm:flex-row sm:justify-between gap-3">
-                            <div className="flex flex-col gap-2 flex-1">
+                            <div className="flex flex-col gap-2 flex-1 min-w-0">
                                 <label 
                                     htmlFor="productCategory"
                                     className="text-sm text-zinc-400"
@@ -156,7 +156,7 @@ export default function AdminPage({ categories, subCategories }: IAdminPageProps
                                     ))}
                                 </select>
                             </div>
-                            <div className="flex flex-col gap-2 flex-1">
+                            <div className="flex flex-col gap-2 flex-1 min-w-0">
                                 <label 
                                     htmlFor="productSubCategory"
                                     className="text-sm text-zinc-400"
