@@ -12,7 +12,7 @@ export default function Register() {
                         Sign Up
                     </h2>
                     <div className="grid grid-cols-2 gap-3">
-                        <div className="flex flex-col gap-1">
+                        <div className="flex flex-col gap-1 min-w-0">
                             <label
                                 htmlFor="firstName"
                                 className="text-sm text-zinc-400"
@@ -28,7 +28,7 @@ export default function Register() {
                                        focus:outline-none focus:border-zinc-600"
                             />
                         </div>
-                        <div className="flex flex-col gap-1">
+                        <div className="flex flex-col gap-1 min-w-0">
                             <label
                                 htmlFor="lastName"
                                 className="text-sm text-zinc-400"
@@ -45,7 +45,7 @@ export default function Register() {
                             />
                         </div>
                     </div>
-                    <div className="flex flex-col gap-1">
+                    <div className="flex flex-col gap-1 min-w-0">
                         <label
                             htmlFor="email"
                             className="text-sm text-zinc-400"
@@ -62,7 +62,7 @@ export default function Register() {
                                    focus:outline-none focus:border-zinc-600"
                         />
                     </div>
-                    <div className="flex flex-col gap-1">
+                    <div className="flex flex-col gap-1 min-w-0">
                         <label
                             htmlFor="password"
                             className="text-sm text-zinc-400"
