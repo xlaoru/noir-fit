@@ -46,7 +46,7 @@ export default function Header({ slug, userRole, avatar }: IHeaderProps) {
 
     return (
         <header className="z-1000 fixed top-0 left-0 w-full bg-zinc-950 border-b border-zinc-900">
-            <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6">
+            <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6">
                 <Link
                     href="/"
                     className="flex items-center gap-1 text-zinc-100 font-semibold tracking-wide"
@@ -77,10 +77,10 @@ export default function Header({ slug, userRole, avatar }: IHeaderProps) {
                         </li>
                     ))}
                 </ul>
-                <div className="flex items-center gap-4">
+                <div className="flex items-center gap-0.5 sm:gap-4">
                     <Link
                         href="/wishlist"
-                        className={`relative flex h-9 w-9 items-center justify-center ${activePage === "wishlist" ? "text-zinc-100" : "text-zinc-400"} hover:text-zinc-300 transition-colors`}
+                        className={`relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center ${activePage === "wishlist" ? "text-zinc-100" : "text-zinc-400"} hover:text-zinc-300 transition-colors`}
                         aria-label="Wishlist"
                     >
                         <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
@@ -90,7 +90,7 @@ export default function Header({ slug, userRole, avatar }: IHeaderProps) {
                     </Link>
                     <Link
                         href="/cart"
-                        className={`relative flex h-9 w-9 items-center justify-center ${activePage === "cart" ? "text-zinc-100" : "text-zinc-400"} hover:text-zinc-300 transition-colors`}
+                        className={`relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center ${activePage === "cart" ? "text-zinc-100" : "text-zinc-400"} hover:text-zinc-300 transition-colors`}
                         aria-label="Cart"
                     >
                         <svg className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.8" viewBox="0 0 24 24">
@@ -102,7 +102,7 @@ export default function Header({ slug, userRole, avatar }: IHeaderProps) {
                     </Link>
                     {userRole === "ADMIN" && (
                         <Link
-                            className={`relative flex h-9 w-9 items-center justify-center ${activePage === "admin" ? "text-zinc-100" : "text-zinc-400"} hover:text-zinc-300 transition-colors`}
+                            className={`relative flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center ${activePage === "admin" ? "text-zinc-100" : "text-zinc-400"} hover:text-zinc-300 transition-colors`}
                             href="/admin"
                         >
                             <CirclePlus className="h-5 w-5" />
@@ -110,7 +110,7 @@ export default function Header({ slug, userRole, avatar }: IHeaderProps) {
                     )}
                     <Link
                         href={`/account/${slug}/profile`}
-                        className={`flex h-9 w-9 items-center justify-center ${activePage === "account" ? "text-zinc-100" : "text-zinc-400"} hover:text-zinc-300 transition-colors`}
+                        className={`flex h-8 w-8 sm:h-9 sm:w-9 items-center justify-center ${activePage === "account" ? "text-zinc-100" : "text-zinc-400"} hover:text-zinc-300 transition-colors`}
                         aria-label="Account"
                     >
                         {
@@ -134,7 +134,7 @@ export default function Header({ slug, userRole, avatar }: IHeaderProps) {
                     </Link>
                     <button
                         onClick={() => setOpen(prev => !prev)}
-                        className="md:hidden relative w-6 h-6 group cursor-pointer"
+                        className="md:hidden relative ml-2 w-6 h-6 group cursor-pointer"
                         aria-label="Open menu"
                     >
                         <span className={`absolute left-0 top-1/2 h-[1.5px] w-4 bg-zinc-400 group-hover:bg-white transition-all duration-300 ${open ? "rotate-45" : "-translate-y-1.5"}`} />
@@ -145,8 +145,8 @@ export default function Header({ slug, userRole, avatar }: IHeaderProps) {
             </nav>
             {
                 open && (
-                    <div ref={menuRef} className="md:hidden absolute top-16 left-0 w-full bg-zinc-950 border border-zinc-900">
-                        <div className="flex flex-col gap-6 p-6 text-zinc-100">
+                    <div ref={menuRef} className="md:hidden absolute top-16 left-0 w-full bg-zinc-950 border-b border-zinc-900 shadow-2xl">
+                        <div className="flex flex-col gap-5 px-4 py-6 sm:px-6 text-lg text-zinc-100">
                             <Link href="/categories/apparel/men" onClick={() => { closeMenu() }}>Men</Link>
                             <Link href="/categories/apparel/women" onClick={() => { closeMenu() }}>Women</Link>
                             <Link href="/categories/accessories" onClick={() => { closeMenu() }}>Accessories</Link>

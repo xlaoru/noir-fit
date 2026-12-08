@@ -17,7 +17,7 @@ export default function Error({
 
     return (
         <section className="flex items-center justify-center min-h-[70vh]">
-            <div className="w-full max-w-xl rounded-3xl bg-zinc-900 border border-zinc-800 p-10 flex flex-col gap-8 text-center shadow-2xl">
+            <div className="w-full max-w-xl rounded-3xl bg-zinc-900 border border-zinc-800 p-6 sm:p-10 flex flex-col gap-8 text-center shadow-2xl">
                 <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-zinc-800 text-red-400">
                     <Ban />
                 </div>

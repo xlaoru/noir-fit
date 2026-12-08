@@ -31,9 +31,9 @@ export default function Orders({ orders, slug, statuses }: IOrdersProps) {
 
     return (
         <div className="flex flex-col gap-4">
-            <div className="flex justify-between">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
                 <h5>Order History</h5>
-                <ul className="flex gap-2">
+                <ul className="flex flex-wrap gap-2">
                     <li onClick={() => updateStatus("all")} className={`uppercase cursor-pointer inline-flex items-center gap-1 rounded-md border px-2 py-0.5 text-xs font-semibold ${currentStatus == "all" ? "bg-zinc-100 text-zinc-800" : "bg-zinc-900 text-zinc-100"}`}>
                         All
                     </li>

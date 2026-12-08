@@ -7,10 +7,10 @@ import Link from "next/link";
 export default function CartCard({ id, title, price, images, gender, slug, type, quantity }: ICartCardProps) {
     const { remove, increase, decrease } = useCart()
     return (
-        <div className="flex justify-between bg-zinc-900 border border-zinc-800 rounded-sm p-3">
-            <div className="flex gap-3">
-                <Link href={`/categories/${type.toLowerCase()}/${gender ? `${gender.toLowerCase()}/` : ""}${slug}`}>
-                    <div className="relative w-[96px] h-[96px] rounded-sm overflow-hidden bg-zinc-800">
+        <div className="flex justify-between gap-3 bg-zinc-900 border border-zinc-800 rounded-sm p-3">
+            <div className="flex gap-3 min-w-0">
+                <Link className="shrink-0" href={`/categories/${type.toLowerCase()}/${gender ? `${gender.toLowerCase()}/` : ""}${slug}`}>
+                    <div className="relative w-20 h-20 sm:w-24 sm:h-24 rounded-sm overflow-hidden bg-zinc-800">
                         <Image
                             src={images[0]}
                             alt={title}
@@ -19,8 +19,8 @@ export default function CartCard({ id, title, price, images, gender, slug, type,
                         />
                     </div>
                 </Link>
-                <div className="flex flex-col gap-3">
-                    <h6>{title}</h6>
+                <div className="flex flex-col gap-3 min-w-0">
+                    <h6 className="line-clamp-2">{title}</h6>
                     <div className="flex items-center gap-3">
                         <button
                             onClick={() => decrease(id)}
@@ -38,7 +38,7 @@ export default function CartCard({ id, title, price, images, gender, slug, type,
                     </div>
                 </div>
             </div>
-            <div className="grid h-full grid-rows-[1fr_auto_1fr] place-items-end">
+            <div className="shrink-0 grid h-full grid-rows-[1fr_auto_1fr] place-items-end">
                 <h6 className="self-start">${price}</h6>
                 <button
                     onClick={() => remove(id)}

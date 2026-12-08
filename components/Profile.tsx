@@ -56,13 +56,13 @@ export default function Profile({
             )}
             <div className="flex flex-col gap-3">
                 <div className="flex flex-col gap-6 z-1">
-                    <div className="flex flex-col gap-6 p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
+                    <div className="flex flex-col gap-6 p-4 sm:p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
                         <div className="flex justify-between gap-3">
                             <form
                                 className="flex flex-col gap-3 flex-1"
                                 action={editUserProfileData}
                             >
-                                <div className="flex items-center gap-6">
+                                <div className="flex items-center gap-4 sm:gap-6">
                                     <div className="relative">
                                         <input
                                             id="avatar"
@@ -107,12 +107,12 @@ export default function Profile({
                                             }
                                         </label>
                                     </div>
-                                    <div className="flex flex-col gap-1">
-                                        <h5>{firstName} {lastName}</h5>
-                                        <p>{email}</p>
+                                    <div className="flex flex-col gap-1 min-w-0">
+                                        <h5 className="break-words">{firstName} {lastName}</h5>
+                                        <p className="break-all">{email}</p>
                                     </div>
                                 </div>
-                                <div className="flex gap-2">
+                                <div className="flex flex-col sm:flex-row gap-3 sm:gap-2">
                                     <div className="flex flex-col gap-2 flex-1">
                                         <label
                                             htmlFor="firstName"
@@ -174,7 +174,7 @@ export default function Profile({
                         </div>
                     </div>
                 </div >
-                <div className="flex flex-col gap-6 p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
+                <div className="flex flex-col gap-6 p-4 sm:p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
                     <div className="flex justify-between">
                         <h6 className="flex items-center gap-2"><MapPin width={16} height={16} className="text-zinc-400" />Shipping Address</h6>
                         <button
@@ -190,7 +190,7 @@ export default function Profile({
                         <li className="text-zinc-400">{country}</li>
                     </ul>
                 </div>
-                <div className="flex flex-col gap-6 p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
+                <div className="flex flex-col gap-6 p-4 sm:p-6 bg-zinc-900 border border-zinc-800 rounded-sm">
                     <div className="flex justify-between">
                         <h6 className="flex items-center gap-2"><CreditCard width={16} height={16} className="text-zinc-400" />Payment Method</h6>
                         <button

@@ -22,25 +22,25 @@ export default function Filters({ categories }: IFiltersProps) {
     }
 
     return (
-        <div className="flex items-center justify-between">
-            <div className="flex gap-2">
+        <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+            <div className="flex gap-2 overflow-x-auto pb-1 -mb-1 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                 <button
                     onClick={() => updateFilters(null, sort)}
-                    className={`flex justify-center items-center py-2 px-5 rounded-sm border border-zinc-800 cursor-pointer transition-colors ${activeCategory === null ? "bg-zinc-100 text-zinc-900" : "bg-zinc-900 text-zinc-300 hover:bg-zinc-800"}`}
+                    className={`shrink-0 whitespace-nowrap flex justify-center items-center py-2 px-4 sm:px-5 rounded-sm border border-zinc-800 cursor-pointer transition-colors ${activeCategory === null ? "bg-zinc-100 text-zinc-900" : "bg-zinc-900 text-zinc-300 hover:bg-zinc-800"}`}
                 >
                     All
                 </button>
                 {categories.map((category) => (
                     <button
                         key={category}
-                        className={`capitalize flex justify-center items-center py-2 px-5 rounded-sm ${category === activeCategory ? "bg-zinc-100 hover:bg-zinc-400 text-zinc-900" : "bg-zinc-900 hover:bg-zinc-800 text-zinc-300 hover:text-zinc-100"} border border-zinc-800 cursor-pointer transition-colors`}
+                        className={`shrink-0 whitespace-nowrap capitalize flex justify-center items-center py-2 px-4 sm:px-5 rounded-sm ${category === activeCategory ? "bg-zinc-100 hover:bg-zinc-400 text-zinc-900" : "bg-zinc-900 hover:bg-zinc-800 text-zinc-300 hover:text-zinc-100"} border border-zinc-800 cursor-pointer transition-colors`}
                         onClick={() => updateFilters(category, sort)}
                     >
                         {category.toLowerCase()}
                     </button>
                 ))}
             </div>
-            <div className="relative w-56">
+            <div className="relative w-full md:w-56 shrink-0">
                 <select
                     value={sort}
                     onChange={(e) => updateFilters(activeCategory, e.target.value)}

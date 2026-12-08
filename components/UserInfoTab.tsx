@@ -5,12 +5,12 @@ import Link from "next/link";
 export default function UserInfoTab({ slug, tabs, currentTab }: IUserInfoTabProps) {
     return (
         <ul
-            className="mt-6 flex flex-col gap-1"
+            className="mt-2 lg:mt-6 flex lg:flex-col gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
             {tabs.map((tab) => (
-                <Link href={`/account/${slug}/${tab.toLowerCase().replace(/\s+/g, "")}`} key={tab}>
+                <Link href={`/account/${slug}/${tab.toLowerCase().replace(/\s+/g, "")}`} key={tab} className="shrink-0">
                     <li
-                        className={`flex items-center gap-3 p-2 rounded-sm cursor-pointer ${currentTab === tab.toLowerCase().replace(/\s+/g, "") ? "bg-zinc-800 text-zinc-100" : "bg-zinc-950 text-zinc-300 hover:bg-zinc-900"}`}
+                        className={`flex items-center gap-2 lg:gap-3 p-2 whitespace-nowrap rounded-sm cursor-pointer ${currentTab === tab.toLowerCase().replace(/\s+/g, "") ? "bg-zinc-800 text-zinc-100" : "bg-zinc-950 text-zinc-300 hover:bg-zinc-900"}`}
                     >
                         <TabIcon tabName={tab} />
                         {tab}
