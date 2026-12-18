@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NoirFit
 
-## Getting Started
+> **Performance over hype.**
 
-First, run the development server:
+**A full-stack e-commerce platform** for a modern sportswear, accessories and nutrition brand. It is built around clean UX and covers the whole shopping journey, from browsing to checkout.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+🔗 **Live demo:** [noir-fit-su2j.vercel.app](https://noir-fit-su2j.vercel.app/)
+
+<img width="1280" height="609" alt="image" src="https://github.com/user-attachments/assets/715300de-95a9-45fe-803a-074d7c5d3016" />
+
+---
+
+## ✨ Features
+
+### Shopping
+- **Product catalog** across Men, Women, Accessories and Nutrition
+- **Tag-based filtering**, **price sorting** and **newest arrivals**
+- **Cart** and **wishlist** with persistent state
+
+### Accounts
+- Complete **authentication flow**: registration, login and **password reset**
+- **Personal profile** with delivery address, payment details and **order history**
+
+### Admin
+- **Product management panel** for adding new items to the catalog
+
+### Under the hood
+- **Redis** for caching and session management
+- **Docker** containerization for consistent deployment
+- **Firebase** for media storage
+- **Radix UI** primitives for accessible components
+
+---
+
+## 🛠 Tech Stack
+
+| Layer | Technologies |
+|---|---|
+| **Frontend** | Next.js, React, TypeScript, Tailwind CSS, Radix UI |
+| **Backend** | Node.js |
+| **Database** | PostgreSQL, Prisma ORM |
+| **Caching & Sessions** | Redis |
+| **Storage** | Firebase (media files) |
+| **DevOps** | Docker |
+
+---
+
+## 🧱 Architecture
+
+```
+Next.js (React + Tailwind + Radix UI)
+        │
+        ▼
+   Node.js API ──▶ Prisma ORM ──▶ PostgreSQL
+        │
+        ├──▶ Redis (cache & sessions)
+        └──▶ Firebase Storage (product media)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- **PostgreSQL + Prisma**: users, products, orders, cart and wishlist
+- **Redis**: caching for faster responses, plus session storage
+- **Firebase**: product images and media uploads
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🚀 Getting Started
 
-## Learn More
+```bash
+# clone the repo
+git clone https://github.com/xlaoru/noir-fit.git
+cd noir-fit
 
-To learn more about Next.js, take a look at the following resources:
+# install dependencies
+npm install
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# run database migrations
+npx prisma migrate dev
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# start the app
+[npm run dev]
+```
 
-## Deploy on Vercel
+### Run with Docker
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```bash
+[docker compose up --build]
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Environment variables
+
+Create a `.env` file:
+
+```env
+[DATABASE_URL=postgresql://...]
+[REDIS_URL=redis://...]
+[FIREBASE_...=...]
+[AUTH_SECRET=...]
+```
+
+---
+
+## 👤 Author
+
+**Illia Sokolov**, Full-Stack & Mobile Developer
+
+[GitHub](https://github.com/xlaoru) · [LinkedIn](https://linkedin.com/in/illia-sokolov-423545248) · [sia212007@gmail.com](mailto:sia212007@gmail.com)
